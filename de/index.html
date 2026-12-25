@@ -1,12 +1,406 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>DiabeteFood – Ratgeber</title>
-<link rel="canonical" href="https://diabetefood.com/de/ratgeber/" />
-<meta http-equiv="refresh" content="0; url=/de/ratgeber/" />
-<script>location.replace('/de/ratgeber/');</script>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DiabeteFood: Diabetes-App mit Lebensmittel-Scanner und Tagebuch</title>
+<meta name="description" content="Die App für Typ-1- und Typ-2-Diabetes: Barcode scannen oder Teller fotografieren und Kohlenhydrate, glykämischen Index und Diabetes-Score sehen. Kostenlos laden." />
+<meta name="author" content="DiabeteFood" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="https://diabetefood.com/de/" />
+<link rel="alternate" hreflang="fr" href="https://diabetefood.com/" />
+<link rel="alternate" hreflang="de" href="https://diabetefood.com/de/" />
+<link rel="alternate" hreflang="x-default" href="https://diabetefood.com/" />
+<meta name="theme-color" content="#FF8A3D" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:site_name" content="DiabeteFood" />
+<meta property="og:url" content="https://diabetefood.com/de/" />
+<meta property="og:title" content="DiabeteFood: Diabetes-App mit Lebensmittel-Scanner und Tagebuch" />
+<meta property="og:description" content="Die App für Typ-1- und Typ-2-Diabetes: Barcode scannen oder Teller fotografieren und Kohlenhydrate, glykämischen Index und Diabetes-Score sehen. Kostenlos laden." />
+<meta property="og:image" content="https://diabetefood.com/app-icon.png" />
+<meta property="og:image:width" content="1024" />
+<meta property="og:image:height" content="1024" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="apple-itunes-app" content="app-id=6764684903" />
+<link rel="icon" type="image/png" href="/app-icon.png" />
+<link rel="apple-touch-icon" href="/app-icon.png" />
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1046389911260321');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1046389911260321&ev=PageView&noscript=1" alt="" />
+</noscript>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MobileApplication",
+ "name": "DiabeteFood",
+ "operatingSystem": "iOS, ANDROID",
+ "applicationCategory": "HealthApplication",
+ "applicationSubCategory": "Nutrition",
+ "description": "App für Menschen mit Typ-1- und Typ-2-Diabetes: Produkte scannen, Mahlzeiten fotografieren, Diabetes-Score und glykämischen Index sehen.",
+ "inLanguage": "de",
+ "url": "https://diabetefood.com/de/",
+ "image": "https://diabetefood.com/app-icon.png",
+ "offers": [
+  {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "EUR",
+   "name": "Kostenlose Version"
+  },
+  {
+   "@type": "Offer",
+   "price": "9.99",
+   "priceCurrency": "EUR",
+   "name": "Premium monatlich"
+  },
+  {
+   "@type": "Offer",
+   "price": "49.99",
+   "priceCurrency": "EUR",
+   "name": "Premium jährlich"
+  }
+ ],
+ "downloadUrl": [
+  "https://apps.apple.com/de/app/diabetefood/id6764684903",
+  "https://play.google.com/store/apps/details?id=com.diabetefood.scanner"
+ ],
+ "author": {
+  "@type": "Organization",
+  "name": "DiabeteFood",
+  "url": "https://diabetefood.com/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "de",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Ist DiabeteFood kostenlos?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Die App ist kostenlos herunterzuladen, und mehrere vollständige Analysen sind gratis, damit Sie sich ein Bild machen können. Premium schaltet unbegrenzte Analysen, den persönlichen Diabetes-Score, den Portionsrechner, die vollständigen Tipps und die Insulinschätzung frei."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kann ich die App testen, bevor ich bezahle?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Sie laden die App kostenlos herunter und können mehrere vollständige Analysen gratis machen. Sie zahlen nur, wenn Sie sich für ein Abo entscheiden. Das Abo können Sie jederzeit bei Google Play oder im App Store kündigen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Eignet sich die App für Typ-1- und Typ-2-Diabetes?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ja. Die App passt ihre Tipps an Ihren Diabetestyp an. Bei Typ 1 stehen Kohlenhydrate und glykämischer Index im Mittelpunkt, bei Typ 2 Ballaststoffe, langsame Kohlenhydrate und weniger zugesetzter Zucker."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Wie funktioniert der Lebensmittel-Scanner?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Halten Sie die Kamera auf den Barcode eines Produkts. DiabeteFood ruft die Nährwerte über OpenFoodFacts ab. Eine künstliche Intelligenz berechnet daraus einen Score, der zu Ihrem Profil passt, und gibt Ihnen konkrete Tipps."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Ersetzt DiabeteFood den Rat eines Arztes?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nein. DiabeteFood dient nur zur Information. Bei allen medizinischen Entscheidungen wenden Sie sich bitte an Ihren Arzt oder Diabetologen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Sind meine Daten privat?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ihr Tagebuch, Ihre Scans und Ihr Profil bleiben auf Ihrem Handy und in Ihrem eigenen iCloud-Backup, auf das wir keinen Zugriff haben. Es gibt zwei Ausnahmen, über die Sie selbst bestimmen: Das Foto einer Mahlzeit wird für die Berechnung an unseren KI-Analysedienst übertragen und nicht gespeichert. Und ein Bericht geht nur dann an medizinisches Fachpersonal, wenn Sie das selbst entscheiden."
+   }
+  }
+ ]
+}
+</script>
+<style>
+:root{
+--o:#FF8A3D;--od:#E5722A;--ol:#FFE5CC;--bg:#FFF7F0;--bg2:#FFF1E6;--card:#FFFFFF;
+--t:#2C1810;--tm:#8B7568;--b:#F5D9C2;--g:#2E7D32;--ink:#1E120B;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--t);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+/* top bar */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,247,240,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--b)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;text-decoration:none}
+.brand img{width:34px;height:34px;border-radius:9px}
+.nav{display:flex;gap:22px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.nav a{text-decoration:none;color:var(--tm)}
+.nav a:hover{color:var(--od)}
+.btn-top{background:var(--o);color:#fff;text-decoration:none;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:10px 16px;border-radius:12px;white-space:nowrap}
+.btn-top:hover{background:var(--od)}
+@media(max-width:860px){.nav{display:none}}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1100px 500px at 80% 10%,#FFE2C7 0%,rgba(255,226,199,0) 60%),linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);border-bottom:1px solid var(--b)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-top:48px;padding-bottom:56px}
+.pill{display:inline-block;background:var(--card);border:1px solid var(--b);border-radius:100px;padding:6px 14px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--tm)}
+.pill b{color:var(--g)}
+.hero h1{font-size:clamp(34px,5.4vw,60px);line-height:1.02;font-weight:900;letter-spacing:-.02em;text-transform:uppercase;margin:20px 0 18px;color:var(--ink)}
+.hero h1 u{text-decoration:none;box-shadow:inset 0 -.18em 0 var(--ol)}
+.hero h1 em{font-style:normal;color:var(--o)}
+.lead{border-left:4px solid var(--o);padding-left:16px;margin-bottom:26px;max-width:560px}
+.lead strong{display:block;font-size:19px;color:var(--ink)}
+.lead span{color:var(--tm);font-size:16px}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}
+.store-btn{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;text-decoration:none;padding:13px 22px;border-radius:14px;box-shadow:0 6px 16px rgba(0,0,0,.14);transition:transform .15s}
+.store-btn:hover{transform:translateY(-2px)}
+.store-btn svg{width:26px;height:26px;flex-shrink:0}
+.store-btn .label{display:flex;flex-direction:column;line-height:1.1}
+.store-btn .small{font-size:11px;opacity:.8}
+.store-btn .big{font-size:18px;font-weight:700}
+.redirect-msg{display:none;background:var(--o);color:#fff;border-radius:14px;padding:15px 18px;margin-bottom:14px;text-align:center;font-weight:800;text-decoration:none;font-size:17px}
+.redirect-msg.show{display:block}
+.qr-box{display:none;align-items:center;gap:16px;background:var(--card);border:1px solid var(--b);border-radius:16px;padding:14px;max-width:440px}
+.qr-box img{width:104px;height:104px;background:#fff;border-radius:10px;padding:4px;flex-shrink:0}
+.qr-box p{font-size:14px;font-weight:600;color:var(--t)}
+.micro{font-size:13px;color:var(--tm);margin-top:14px}
+/* phone */
+.phones{position:relative;height:560px}
+.phone{position:absolute;width:250px;aspect-ratio:9/19.5;background:#111;border-radius:40px;padding:10px;box-shadow:0 30px 60px rgba(120,60,20,.25)}
+.phone .screen{width:100%;height:100%;border-radius:31px;overflow:hidden;background:linear-gradient(180deg,#FFF7F0,#FFE9D6);display:flex;align-items:center;justify-content:center}
+.phone .screen img,.phone .screen video{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.phone .screen img.ph{width:96px;height:96px;object-fit:contain;border-radius:22px}
+.phone.p1{left:50%;top:0;transform:translateX(-30%) rotate(3deg);z-index:2}
+.phone.p2{left:50%;top:60px;transform:translateX(-95%) rotate(-6deg);opacity:.95}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:32px}.phones{height:480px}.phone{width:220px}.phone.p2{display:none}.phone.p1{transform:translateX(-50%) rotate(2deg)}}
+/* strip */
+.strip{background:var(--ink);color:#FFE5CC}
+.strip .wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 36px;padding:16px 20px;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.strip span::before{content:"●";color:var(--o);margin-right:10px}
+/* sections */
+section{padding:72px 0}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--od);margin-bottom:10px}
+h2{font-size:clamp(26px,3.6vw,40px);line-height:1.1;font-weight:900;letter-spacing:-.01em;text-transform:uppercase;color:var(--ink);margin-bottom:14px}
+.sub{color:var(--tm);font-size:17px;max-width:640px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--b);border-radius:20px;padding:22px}
+.card .ic{width:44px;height:44px;border-radius:12px;background:var(--ol);display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:14px}
+.card h3{font-size:18px;color:var(--ink);margin-bottom:6px}
+.card p{font-size:15px;color:var(--tm)}
+.tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.08em;background:var(--o);color:#fff;border-radius:6px;padding:2px 7px;margin-left:6px;vertical-align:middle}
+/* steps */
+.steps{background:var(--bg2);border-top:1px solid var(--b);border-bottom:1px solid var(--b)}
+.step{display:grid;grid-template-columns:80px 1fr;gap:18px;padding:22px 0;border-top:1px solid var(--b)}
+.step:first-of-type{border-top:0}
+.step .n{font-size:44px;font-weight:900;color:var(--o);line-height:1}
+.step h3{font-size:20px;text-transform:uppercase;color:var(--ink);margin-bottom:4px}
+.step p{color:var(--tm)}
+/* problem */
+.problem{background:var(--ink);color:#F6E3D3}
+.problem h2{color:#fff}
+.problem h2 em{font-style:normal;color:var(--o)}
+.problem p{max-width:720px;color:#E8CDB8;font-size:17px;margin-bottom:14px}
+.problem .big{font-size:20px;font-weight:800;color:#fff;margin-top:22px;text-transform:uppercase;letter-spacing:.02em}
+.btn-main{display:inline-block;margin-top:24px;background:var(--o);color:#fff;text-decoration:none;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:15px 24px;border-radius:14px}
+.btn-main:hover{background:var(--od)}
+/* guides */
+.glist{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:860px){.glist{grid-template-columns:1fr}}
+.glist a{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);border:1px solid var(--b);border-radius:14px;padding:14px 18px;text-decoration:none;font-weight:700;color:var(--ink)}
+.glist a::after{content:"→";color:var(--o);font-weight:900}
+.glist a:hover{border-color:var(--o)}
+.more{display:inline-block;margin-top:18px;font-weight:800;color:var(--od);text-decoration:none;letter-spacing:.06em;text-transform:uppercase;font-size:13px}
+/* pricing */
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:700px){.price-grid{grid-template-columns:1fr}}
+.price-card{background:var(--card);border:1px solid var(--b);border-radius:20px;padding:22px;text-align:center;position:relative}
+.price-card.popular{border:2px solid var(--o)}
+.price-card.popular::before{content:"BELIEBT";position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:var(--o);color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em;padding:3px 12px;border-radius:10px}
+.price-card .price{font-size:30px;font-weight:900;color:var(--od);margin:6px 0}
+.price-card .freq{font-size:13px;color:var(--tm)}
+.price-card .save{display:inline-block;margin-top:8px;background:var(--g);color:#fff;font-size:11px;font-weight:800;padding:2px 9px;border-radius:8px}
+.legal-note{font-size:12px;color:var(--tm);text-align:center;margin-top:14px}
+/* faq */
+details{background:var(--card);border:1px solid var(--b);border-radius:14px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:800;color:var(--ink);list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--o);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--tm)}
+details a{color:var(--od)}
+/* footer */
+.footer{border-top:1px solid var(--b);padding:32px 0 48px;text-align:center;font-size:13px;color:var(--tm)}
+.footer a{color:var(--od);text-decoration:none}
+/* deutsche Startseite */
+.shot{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 30px 60px rgba(120,60,20,.2)}
+.hero h1{hyphens:manual;overflow-wrap:break-word}
+.lang{margin-top:12px}
+</style>
 </head>
-<body><p><a href="/de/ratgeber/">Zu den DiabeteFood-Ratgebern</a></p></body>
+
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/de/"><img src="/app-icon.png" alt="DiabeteFood" />DiabeteFood</a>
+<nav class="nav"><a href="#fonctions">Funktionen</a><a href="#comment">So geht’s</a><a href="/de/ratgeber/">Ratgeber</a><a href="#tarifs">Preise</a><a href="#faq">FAQ</a></nav>
+<a class="btn-top" href="#telecharger">App laden</a>
+</div></header>
+
+<main>
+<section class="hero" id="telecharger" style="padding:0"><div class="wrap">
+<div>
+<div class="pill"><b>Kostenlos</b> · Typ 1 und Typ 2 · iPhone und Android</div>
+<h1>Der Nutri-Score kennt <u>Ihren Diabetes</u> nicht.<br><em>DiabeteFood schon.</em></h1>
+<div class="lead"><strong>Scannen Sie ein Produkt oder fotografieren Sie Ihren Teller.</strong><span>Kohlenhydrate, glykämischer Index und ein Score für Ihren Typ 1 oder Typ 2, in wenigen Sekunden.</span></div>
+<a id="mobile-cta" class="redirect-msg" href="https://apps.apple.com/de/app/diabetefood/id6764684903?pt=128756484&ct=startseite&mt=8">DiabeteFood kostenlos laden</a>
+<div class="buttons">
+<a class="store-btn" id="ios-btn" href="https://apps.apple.com/de/app/diabetefood/id6764684903?pt=128756484&ct=startseite&mt=8" aria-label="DiabeteFood im App Store laden">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/></svg>
+<div class="label"><span class="small">Laden im</span><span class="big">App Store</span></div></a>
+<a class="store-btn" id="android-btn" href="https://play.google.com/store/apps/details?id=com.diabetefood.scanner&hl=de" aria-label="DiabeteFood bei Google Play laden">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.609 1.814 13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198 2.464 1.428a1 1 0 0 1 0 1.73l-2.464 1.427-2.498-2.497 2.498-2.498zM5.864 2.658 16.802 8.99l-2.302 2.302L5.864 2.658z"/></svg>
+<div class="label"><span class="small">Jetzt bei</span><span class="big">Google Play</span></div></a>
+</div>
+<div class="qr-box"><img src="/guides/qr-app.svg" width="104" height="104" alt="QR-Code zum Laden der App DiabeteFood" /><p>Am Computer? Scannen Sie diesen Code mit Ihrem Handy, um die App zu laden.</p></div>
+<p class="micro">Kostenlos herunterladen · Mehrere Analysen gratis</p>
+</div>
+<div><img class="shot" src="/img/app/app-scan-de.webp" width="1200" height="900" alt="DiabeteFood: Produkt scannen und glykämischen Index, Diabetes-Score und Kohlenhydrate sehen" /></div>
+</div></section>
+
+<div class="strip"><div class="wrap"><span>Barcode-Scanner</span><span>Teller-Foto mit KI-Analyse</span><span>Score für Ihren Diabetes</span><span>Glykämischer Index</span></div></div>
+
+<section id="fonctions"><div class="wrap">
+<div class="kicker">Funktionen</div>
+<h2>Alles, um zu wissen, was Sie essen können.</h2>
+<p class="sub">Ein einfacher Scanner sagt Ihnen, ob ein Produkt allgemein „gut“ ist. DiabeteFood sagt Ihnen, ob es gut für Sie und Ihren Diabetestyp ist.</p>
+<div class="grid">
+<div class="card"><div class="ic">▦</div><h3>Barcode-Scanner</h3><p>Halten Sie die Kamera auf ein Produkt: Die App ruft die Daten von OpenFoodFacts ab und gibt Ihnen ein klares Urteil.</p></div>
+<div class="card"><div class="ic">📷</div><h3>Foto Ihrer Mahlzeit</h3><p>Fotografieren Sie Ihren Teller: Die KI erkennt die Lebensmittel, schätzt Portionen und Kohlenhydrate und berechnet einen Gesamtscore.</p></div>
+<div class="card"><div class="ic">◎</div><h3>Diabetes-Score</h3><p>Ein Score für Typ 1 oder Typ 2, der Kohlenhydrate, glykämischen Index, Ballaststoffe und zugesetzten Zucker berücksichtigt.</p></div>
+<div class="card"><div class="ic">↗</div><h3>Glykämischer Index</h3><p>Zu jedem Produkt eine Schätzung des glykämischen Index und Tipps, wann Sie es am besten essen.</p></div>
+<div class="card"><div class="ic">⚖</div><h3>Portionsrechner <span class="tag">PREMIUM</span></h3><p>Passen Sie die Menge an und sehen Sie sofort die passenden Kohlenhydrate. Eine unverbindliche Insulinschätzung ist nach ärztlicher Freigabe möglich.</p></div>
+<div class="card"><div class="ic">★</div><h3>Tagebuch und Motivation</h3><p>Verlauf Ihrer Scans und Mahlzeiten, Abzeichen und Serien, damit gute Gewohnheiten Tag für Tag bleiben.</p></div>
+</div>
+</div></section>
+
+<section class="steps" id="comment"><div class="wrap">
+<div class="kicker">So geht’s</div>
+<h2>Drei Schritte, mehr nicht.</h2>
+<div class="step"><div class="n">01</div><div><h3>Diabetestyp angeben</h3><p>Typ 1 oder Typ 2: Die App passt Scores und Tipps an Ihr Profil an.</p></div></div>
+<div class="step"><div class="n">02</div><div><h3>Scannen oder fotografieren</h3><p>Ein Barcode im Supermarkt, ein Teller im Restaurant oder zu Hause.</p></div></div>
+<div class="step"><div class="n">03</div><div><h3>Bewusst essen</h3><p>Kohlenhydrate, glykämischer Index, Urteil und Alternativen: Sie entscheiden und wissen, was Sie essen.</p></div></div>
+</div></section>
+
+<section class="problem"><div class="wrap">
+<div class="kicker" style="color:var(--o)">Das Problem</div>
+<h2>„0 % Fett.“<br><em>Und trotzdem steigt Ihr Blutzucker.</em></h2>
+<p>Etiketten und Nährwert-Noten sind für alle gemacht. Ein „leichtes“ oder gut bewertetes Produkt kann viel zugesetzten Zucker oder schnelle Stärke enthalten und den Blutzucker steigen lassen.</p>
+<p>DiabeteFood achtet auf das, was bei Diabetes wirklich zählt: die Menge der Kohlenhydrate, wie schnell sie wirken, die Ballaststoffe und die Portion, die Sie wirklich essen.</p>
+<p class="big">Keine allgemeine Note. Eine Antwort für Ihren Diabetes.</p>
+<a class="btn-main" href="#telecharger">DiabeteFood laden</a>
+</div></section>
+
+<section id="guides"><div class="wrap">
+<div class="kicker">Kostenlose Ratgeber</div>
+<h2>Die Fragen, die Sie sich stellen.</h2>
+<p class="sub">Einfache Antworten mit Quellen (Ciqual-Tabelle der ANSES, internationale Tabellen zum glykämischen Index).</p>
+<div class="glist">
+<a href="/de/ratgeber/haferflocken-diabetes">Haferflocken: Wie viel zum Frühstück?</a>
+<a href="/de/ratgeber/kartoffeln-diabetes">Kartoffeln: glykämischer Index und Portionen</a>
+<a href="/de/ratgeber/nudeln-kohlenhydrate">Wie viele Kohlenhydrate haben 100 g Nudeln?</a>
+<a href="/de/ratgeber/schokolade-fuer-diabetiker">Schokolade für Diabetiker</a>
+<a href="/de/ratgeber/apfel-diabetes">Diabetes: Darf man Äpfel essen?</a>
+<a href="/de/ratgeber/pizza-diabetes">Pizza: Wie viele Kohlenhydrate hat ein Stück?</a>
+<a href="/de/ratgeber/doener-diabetes">Döner: Kohlenhydrate und richtig bestellen</a>
+<a href="/de/ratgeber/bier-diabetes">Bier bei Diabetes</a>
+</div>
+<a class="more" href="/de/ratgeber/">Alle Ratgeber ansehen →</a>
+</div></section>
+
+<section id="tarifs" style="background:var(--bg2);border-top:1px solid var(--b);border-bottom:1px solid var(--b)"><div class="wrap">
+<div class="kicker">Preise</div>
+<h2>Kostenlos starten.</h2>
+<p class="sub">Laden Sie die App und machen Sie mehrere vollständige Analysen gratis. Sie zahlen nur, wenn Sie sich für Premium entscheiden.</p>
+<div class="price-grid">
+<div class="price-card"><div class="freq">Kostenlose Version</div><div class="price">0 €</div><div class="freq">Mehrere Analysen<br>gratis zum Testen</div></div>
+<div class="price-card"><div class="freq">Premium monatlich</div><div class="price">9,99 €</div><div class="freq">pro Monat</div></div>
+<div class="price-card popular"><div class="freq">Premium jährlich</div><div class="price">49,99 €</div><div class="freq">pro Jahr, also 4,17 €/Monat<br><strong>mit kostenloser Testphase</strong></div><div class="save">−58 %</div></div>
+</div>
+<p class="legal-note">Das Abo verlängert sich automatisch und ist jederzeit bei Google Play oder im App Store kündbar.</p>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:820px">
+<div class="kicker">Häufige Fragen</div>
+<h2>Sie fragen sich …</h2>
+<details><summary>Ist DiabeteFood kostenlos?</summary><p>Die App ist kostenlos herunterzuladen, und mehrere vollständige Analysen sind gratis, damit Sie sich ein Bild machen können. Premium schaltet unbegrenzte Analysen, den persönlichen Diabetes-Score, den Portionsrechner, die vollständigen Tipps und die Insulinschätzung frei.</p></details>
+<details><summary>Kann ich die App testen, bevor ich bezahle?</summary><p>Ja. Sie laden die App kostenlos herunter und können mehrere vollständige Analysen gratis machen. Sie zahlen nur, wenn Sie sich für ein Abo entscheiden. Das Abo können Sie jederzeit bei Google Play oder im App Store kündigen.</p></details>
+<details><summary>Eignet sich die App für Typ-1- und Typ-2-Diabetes?</summary><p>Ja. Die App passt ihre Tipps an Ihren Diabetestyp an. Bei Typ 1 stehen Kohlenhydrate und glykämischer Index im Mittelpunkt, bei Typ 2 Ballaststoffe, langsame Kohlenhydrate und weniger zugesetzter Zucker.</p></details>
+<details><summary>Wie funktioniert der Lebensmittel-Scanner?</summary><p>Halten Sie die Kamera auf den Barcode eines Produkts. DiabeteFood ruft die Nährwerte über OpenFoodFacts ab. Eine künstliche Intelligenz berechnet daraus einen Score, der zu Ihrem Profil passt, und gibt Ihnen konkrete Tipps.</p></details>
+<details><summary>Ersetzt DiabeteFood den Rat eines Arztes?</summary><p>Nein. DiabeteFood dient nur zur Information. Bei allen medizinischen Entscheidungen wenden Sie sich bitte an Ihren Arzt oder Diabetologen.</p></details>
+<details><summary>Sind meine Daten privat?</summary><p>Ihr Tagebuch, Ihre Scans und Ihr Profil bleiben auf Ihrem Handy und in Ihrem eigenen iCloud-Backup, auf das wir keinen Zugriff haben. Es gibt zwei Ausnahmen, über die Sie selbst bestimmen: Das Foto einer Mahlzeit wird für die Berechnung an unseren KI-Analysedienst übertragen und nicht gespeichert. Und ein Bericht geht nur dann an medizinisches Fachpersonal, wenn Sie das selbst entscheiden.</p></details>
+</div></section>
+</main>
+
+<footer class="footer"><div class="wrap">
+<p>© 2026 DiabeteFood · <a href="/de/ratgeber/">Ratgeber</a> · <a href="/terms.html">Nutzungsbedingungen</a> · <a href="/privacy.html">Datenschutz</a></p>
+<p class="lang"><a href="/?lang=fr" hreflang="fr" lang="fr">Français</a> · <strong>Deutsch</strong></p>
+<p style="margin-top:12px;font-size:11px;opacity:.75">DiabeteFood dient zur Information und ersetzt nicht den Rat von medizinischem Fachpersonal.<br>Medizinische Quellen: Fédération Française des Diabétiques, Diabète Belgique, Inserm, WHO.</p>
+</div></footer>
+
+<script>
+// Handy: Button zum passenden Store. Ein Store-Klick = Lead.
+(function () {
+var ua = navigator.userAgent || "";
+var cta = document.getElementById("mobile-cta"), url = null;
+if (/iPad|iPhone|iPod/.test(ua)) { url = document.getElementById("ios-btn").href; }
+else if (/android/i.test(ua)) { url = document.getElementById("android-btn").href; }
+if (url) { cta.href = url; cta.classList.add("show"); }
+["ios-btn", "android-btn", "mobile-cta"].forEach(function (id) {
+document.getElementById(id).addEventListener("click", function () { if (typeof fbq === "function") { fbq('track', 'Lead'); } });
+});
+var mob = /android|iphone|ipad|ipod/i.test(ua) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(ua));
+if (!mob) { document.querySelectorAll(".qr-box").forEach(function (e) { e.style.display = "flex"; }); }
+})();
+</script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a)return;var h=a.href||"";var os=h.indexOf("apps.apple.com")>-1?"ios":h.indexOf("play.google.com")>-1?"android":"";if(!os)return;var pos=a.id||a.getAttribute("data-pos")||"lien";if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:"store-"+os+"-"+pos+(location.pathname.replace(/\/$/,"")||"/startseite"),title:"Clic store "+os+" ("+pos+")",event:true});}});</script>
+<script data-goatcounter="https://diabetefood.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script id="df-attr">
+(function(){try{var r=(document.referrer||"")+" "+location.search,k="df_src",src="";
+var ai=[["chatgpt","chatgpt.com"],["chatgpt","chat.openai.com"],["perplexity","perplexity.ai"],["gemini","gemini.google.com"],["copilot","copilot.microsoft.com"],["claude","claude.ai"],["mistral","chat.mistral.ai"],["deepseek","chat.deepseek.com"]];
+for(var j=0;j<ai.length;j++){if(r.indexOf(ai[j][1])>-1){src=ai[j][0];break;}}
+if(!src&&/^https?:\/\/(www\.)?google\./i.test(document.referrer))src="google";
+try{if(src)sessionStorage.setItem(k,src);else src=sessionStorage.getItem(k)||"";}catch(e){}
+var g=src==="google",ia=!!src&&!g;
+var p=location.pathname,de=p.indexOf("/de/")===0,slug=(p.split("/").filter(Boolean).pop()||"index").replace(/\.html$/,"");
+var typ=de?"startseite":(p.indexOf("/guides")===0?"guides":(slug==="app"?"app":"accueil"));var med=g?"organic":ia?"ai":"site",camp=typ;
+var ref="utm_source="+(src||"diabetefood.com")+"&utm_medium="+med+"&utm_campaign="+camp;
+document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function(a){var u=new URL(a.href);u.searchParams.set("referrer",ref);a.href=u.toString();});
+document.querySelectorAll('a[href*="apps.apple.com"]').forEach(function(a){var u=new URL(a.href);u.searchParams.set("ct",(g?"seo-":ia?"ia-":"site-")+typ);a.href=u.toString();});
+}catch(e){}})();
+</script>
+</body>
 </html>

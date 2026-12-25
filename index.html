@@ -3,6 +3,19 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- ===== Langue : téléphone/navigateur en allemand -> /de/ (choix manuel mémorisé via ?lang=fr) ===== -->
+<script>
+(function(){try{
+var q=/[?&]lang=(fr|de)\b/.exec(location.search),c=q&&q[1];
+try{if(c)localStorage.setItem("df_lang",c);else c=localStorage.getItem("df_lang");}catch(e){}
+var l=(navigator.languages&&navigator.languages[0])||navigator.language||"";
+if(c==="fr"||(c!=="de"&&!/^de\b/i.test(l)))return;
+// garde la source (Google / IA) pour la mesure des installations
+try{var r=document.referrer||"",m=/^https?:\/\/(www\.)?google\./i.test(r)?"google":(/(chatgpt|perplexity|gemini\.google|copilot\.microsoft|claude|mistral|deepseek)\.(com|ai)/i.exec(r)||[])[1];
+if(m)sessionStorage.setItem("df_src",m.split(".")[0]);}catch(e){}
+location.replace("/de/"+location.search+location.hash);
+}catch(e){}})();
+</script>
 
 <!-- ===== SEO ===== -->
 <title>DiabeteFood — Application diabète : scanner alimentaire et journal nutritionnel</title>
@@ -12,6 +25,9 @@
 <meta name="robots" content="index, follow" />
 <meta name="googlebot" content="index, follow" />
 <link rel="canonical" href="https://diabetefood.com/" />
+<link rel="alternate" hreflang="fr" href="https://diabetefood.com/" />
+<link rel="alternate" hreflang="de" href="https://diabetefood.com/de/" />
+<link rel="alternate" hreflang="x-default" href="https://diabetefood.com/" />
 <meta name="theme-color" content="#FF8A3D" />
 <meta name="geo.region" content="FR" />
 <meta name="language" content="French" />
@@ -394,6 +410,7 @@ details a{color:var(--od)}
 
 <footer class="footer"><div class="wrap">
 <p>© 2026 DiabeteFood · <a href="/guides/">Guides</a> · <a href="terms.html">Conditions d'utilisation</a> · <a href="privacy.html">Confidentialité</a></p>
+<p style="margin-top:12px"><strong>Français</strong> · <a href="/?lang=de" hreflang="de" lang="de">Deutsch</a></p>
 <p style="margin-top:12px;font-size:11px;opacity:.75">DiabeteFood est un outil d'information. Il ne remplace pas l'avis d'un professionnel de santé.<br>Sources médicales : Fédération Française des Diabétiques, Diabète Belgique, Inserm, OMS.</p>
 </div></footer>
 
